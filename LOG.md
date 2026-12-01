@@ -6,6 +6,11 @@
 Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed. Promote with `python runner/review.py promote <id>`.
 
 
+## Week of 2026-11-30
+
+- [ ] `2026-12-01_disc-golf-routing-endogeneity-anomaly` — Disc Golf Score Anomaly Detection via Course Layout Routing Endogeneity
+      self: "This has legs because it forces anomaly detection to confront *selection bias in what anomalies you observe*: the technique assumes score anomalies are independent of which course layout was played, but causal inference reveals they're confounded by unobserved player state (fatigue) that drives both routing choice and score outcome. Standard IQR/isolation-forest anomaly detection fails to separate 'this score is weird for this route' from 'this player picked this route because they're secretly injured and wanted an easier course,' forcing the analyst to use backdoor adjustment on course difficulty or instrumental variables on course selection."
+
 ## Week of 2026-11-23
 
 - [ ] `2026-11-24_garden-plot-harvest-window-clustering` — Garden Plot Spatial Clustering Under Concurrent Harvest-Window Constraints
