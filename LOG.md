@@ -10,6 +10,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
 
 - [ ] `2026-12-01_disc-golf-routing-endogeneity-anomaly` — Disc Golf Score Anomaly Detection via Course Layout Routing Endogeneity
       self: "This has legs because it forces anomaly detection to confront *selection bias in what anomalies you observe*: the technique assumes score anomalies are independent of which course layout was played, but causal inference reveals they're confounded by unobserved player state (fatigue) that drives both routing choice and score outcome. Standard IQR/isolation-forest anomaly detection fails to separate 'this score is weird for this route' from 'this player picked this route because they're secretly injured and wanted an easier course,' forcing the analyst to use backdoor adjustment on course difficulty or instrumental variables on course selection."
+- [ ] `2026-12-02_qso-interval-clustering-band-switch-stationarity` — QSO Interval Clustering Stationarity Collapse Under Band-Switching Endogeneity
+      self: "This has real legs: clustering inter-QSO intervals is non-obvious for contest logs (which reward raw contact count, not timing patterns), and the band-switching endogeneity actually breaks standard stationarity assumptions that K-means and hierarchical clustering silently assume. The seam is real."
 
 ## Week of 2026-11-23
 
