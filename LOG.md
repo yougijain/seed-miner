@@ -14,6 +14,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
       self: "This has real legs: clustering inter-QSO intervals is non-obvious for contest logs (which reward raw contact count, not timing patterns), and the band-switching endogeneity actually breaks standard stationarity assumptions that K-means and hierarchical clustering silently assume. The seam is real."
 - [ ] `2026-12-03_birdwatcher-rarity-matching-collapse` — Rarity-Matching Paradox: When Competitive Birdwatchers Can't Be Paired by Species Overlap
       self: "This has real legs: the core insight is that matching_recommendation assumes similarity is good, but in competitive birdwatching, expertise creates *anti-similarity* (each watcher chases different rare birds to avoid competition). When bipartite matching tries to pair watchers by shared sightings, it fractures into single-node components, forcing the algorithm to become a *diagnostic tool for skill stratification* rather than a recommender. The domain-technique mismatch is genuine and the modification is non-trivial."
+- [ ] `2026-12-04_ll-schedule-rest-clustering` — Little League Schedule Fairness: Detecting Latent Team Clustering via Rest-Day Desynchronization
+      self: "This has legs: standard causal inference assumes treatment → outcome, but here we invert it to use observed rest-day clustering as a confounder-discovery tool, forcing propensity-score matching to work backward from outcome-clustering to infer unobserved scheduling bias rather than forward from treatment assignment."
 
 ## Week of 2026-11-23
 
