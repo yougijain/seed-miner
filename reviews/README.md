@@ -6,6 +6,7 @@ One file per week summarising the seeds generated in that week.
 
 | Week | Generated | Promoted | Rejected | Unreviewed |
 |------|-----------|----------|----------|------------|
+| [Week of 2026-12-07](week-of-2026-12-07.md) | 1 | 0 | 0 | 1 |
 | [Week of 2026-11-30](week-of-2026-11-30.md) | 4 | 0 | 0 | 4 |
 | [Week of 2026-11-23](week-of-2026-11-23.md) | 5 | 0 | 0 | 5 |
 | [Week of 2026-11-16](week-of-2026-11-16.md) | 5 | 0 | 0 | 5 |

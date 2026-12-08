@@ -6,6 +6,11 @@
 Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed. Promote with `python runner/review.py promote <id>`.
 
 
+## Week of 2026-12-07
+
+- [ ] `2026-12-08_qso-temporal-matching-collapse` — QSO Partner Stability via Temporal Matching Collapse
+      self: "This has legs: matching_recommendation assumes stable entity sets and stable relationship preferences. Amateur radio QSO logs force the matcher to handle *endogenous temporal fragmentation* where the same operator's partner graph reshapes due to unobserved propagation-mode switching, breaking the assumption that 'operator A matches with operators {B,C,D}' across time. The matcher must invert from recommending stable partnerships to detecting *when partnerships become unmatchable* as a mode-switch signal."
+
 ## Week of 2026-11-30
 
 - [ ] `2026-12-01_disc-golf-routing-endogeneity-anomaly` — Disc Golf Score Anomaly Detection via Course Layout Routing Endogeneity
