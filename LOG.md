@@ -10,6 +10,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
 
 - [ ] `2026-12-08_qso-temporal-matching-collapse` — QSO Partner Stability via Temporal Matching Collapse
       self: "This has legs: matching_recommendation assumes stable entity sets and stable relationship preferences. Amateur radio QSO logs force the matcher to handle *endogenous temporal fragmentation* where the same operator's partner graph reshapes due to unobserved propagation-mode switching, breaking the assumption that 'operator A matches with operators {B,C,D}' across time. The matcher must invert from recommending stable partnerships to detecting *when partnerships become unmatchable* as a mode-switch signal."
+- [ ] `2026-12-09_theater-audience-seating-graph-endogeneity` — Theater Audience Clustering Under Seat-Occupancy Endogeneity
+      self: "This has legs: graph community detection expects structural clusters to be *stable features*, but in theater seating, clusters are *endogenously triggered* by invisible show quality. The same theater, same seats, produce random occupancy under normal conditions but tight spatial clustering under unobserved failures (cast illness, tech collapse, word-of-mouth damage). The technique must invert: instead of 'find clusters = find natural community structure', it becomes 'find clusters = find evidence of exogenous show collapse'."
 
 ## Week of 2026-11-30
 
