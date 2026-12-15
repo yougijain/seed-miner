@@ -6,6 +6,11 @@
 Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed. Promote with `python runner/review.py promote <id>`.
 
 
+## Week of 2026-12-14
+
+- [ ] `2026-12-15_birdwatch-rarity-matching-fragmentation` — Rarity-Matching Fragmentation: Detecting When Competitive Birdwatchers Become Unmatchable
+      self: "This has real conceptual teeth: the matching algorithm must handle the inversion where expertise *increases* unmatchability, and the matching failure itself becomes the diagnostic signal rather than a problem to solve."
+
 ## Week of 2026-12-07
 
 - [ ] `2026-12-08_qso-temporal-matching-collapse` — QSO Partner Stability via Temporal Matching Collapse
