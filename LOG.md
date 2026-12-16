@@ -10,6 +10,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
 
 - [ ] `2026-12-15_birdwatch-rarity-matching-fragmentation` — Rarity-Matching Fragmentation: Detecting When Competitive Birdwatchers Become Unmatchable
       self: "This has real conceptual teeth: the matching algorithm must handle the inversion where expertise *increases* unmatchability, and the matching failure itself becomes the diagnostic signal rather than a problem to solve."
+- [ ] `2026-12-16_qso-matching-stability-band-switch` — QSO Partner Matching Stability Under Band-Switching: Detecting Hidden Mode Transitions
+      self: "This has legs: standard bipartite matching assumes stable entity relationships, but amateur radio logs have an invisible confounder (operator intent/mode) that *endogenously reshapes* who can match with whom. The seam is forcing matching to work backward—from 'why did this operator's partner set suddenly become unmatchable?' to 'this operator probably switched modes.'"
 
 ## Week of 2026-12-07
 
