@@ -14,6 +14,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
       self: "This has legs: standard bipartite matching assumes stable entity relationships, but amateur radio logs have an invisible confounder (operator intent/mode) that *endogenously reshapes* who can match with whom. The seam is forcing matching to work backward—from 'why did this operator's partner set suddenly become unmatchable?' to 'this operator probably switched modes.'"
 - [ ] `2026-12-16_garden-plot-rotation-feasibility-collapse` — Garden Plot Rotation Feasibility Collapse: When Plot-Swapping Optimization Breaks Down Under Gardener Preference Clustering
       self: "This has legs: it's NOT a standard crop-rotation or calendar optimization problem. Instead, it inverts the question—the optimizer discovers that some gardeners form incompatible preference clusters whose joint constraints make rotational swaps mathematically infeasible, even though each gardener individually is flexible. That's a real seam where bin-packing scheduling reveals hidden structure rather than just 'packing stuff efficiently.'"
+- [ ] `2026-12-17_qso-callsign-embedding-sparsity-collapse` — QSO Call-Sign Linguistic Clustering: When Word Embedding Breaks on Sparse Radio Call Tokens
+      self: "This has real legs: embedding NLP assumes dense token repetition across corpora, but radio callsigns are unique identifiers (10K+ vocabulary, <1 repetition each in typical contest logs). The seam is real—standard word2vec/GloVe fail on this sparsity. The workaround (co-mention graph + clustering instead of embedding) is a genuine inversion of the technique."
 
 ## Week of 2026-12-07
 
