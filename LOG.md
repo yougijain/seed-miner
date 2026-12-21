@@ -6,6 +6,11 @@
 Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed. Promote with `python runner/review.py promote <id>`.
 
 
+## Week of 2026-12-21
+
+- [ ] `2026-12-21_qso-interval-stationarity-band-switching` — QSO Interval Stationarity Collapse Under Band-Switching: Detecting Hidden Operator Mode Shifts via Scheduling Feasibility
+      self: "This has legs: optimization_scheduling is built for resource allocation (time slots, frequencies), but here it's inverted to diagnose *operator state* by detecting when the packing problem itself becomes infeasible—the seam is that band-switching endogenously fragments inter-QSO intervals, breaking stationarity assumptions that make packing tractable."
+
 ## Week of 2026-12-14
 
 - [ ] `2026-12-15_birdwatch-rarity-matching-fragmentation` — Rarity-Matching Fragmentation: Detecting When Competitive Birdwatchers Become Unmatchable
