@@ -10,6 +10,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
 
 - [ ] `2026-12-21_qso-interval-stationarity-band-switching` — QSO Interval Stationarity Collapse Under Band-Switching: Detecting Hidden Operator Mode Shifts via Scheduling Feasibility
       self: "This has legs: optimization_scheduling is built for resource allocation (time slots, frequencies), but here it's inverted to diagnose *operator state* by detecting when the packing problem itself becomes infeasible—the seam is that band-switching endogenously fragments inter-QSO intervals, breaking stationarity assumptions that make packing tractable."
+- [ ] `2026-12-22_birdwatch-betweenness-expertise-drift` — Rarity-Obsession Degree Drift: Detecting Hidden Skill Tiers in Competitive Birdwatching via Graph Betweenness Collapse Under Expertise-Driven Segregation
+      self: "Has legs: applies betweenness centrality in a backward way—watchers are nodes, shared sightings are edges, and the signal is not 'find connector hubs' but 'detect when connector hubs collapse,' which requires inverting the technique to treat topological absence as evidence of unobserved expertise clustering."
 
 ## Week of 2026-12-14
 
