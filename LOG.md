@@ -12,6 +12,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
       self: "This has legs: optimization_scheduling is built for resource allocation (time slots, frequencies), but here it's inverted to diagnose *operator state* by detecting when the packing problem itself becomes infeasible—the seam is that band-switching endogenously fragments inter-QSO intervals, breaking stationarity assumptions that make packing tractable."
 - [ ] `2026-12-22_birdwatch-betweenness-expertise-drift` — Rarity-Obsession Degree Drift: Detecting Hidden Skill Tiers in Competitive Birdwatching via Graph Betweenness Collapse Under Expertise-Driven Segregation
       self: "Has legs: applies betweenness centrality in a backward way—watchers are nodes, shared sightings are edges, and the signal is not 'find connector hubs' but 'detect when connector hubs collapse,' which requires inverting the technique to treat topological absence as evidence of unobserved expertise clustering."
+- [ ] `2026-12-23_colony-brood-forecast-lag-endogeneity` — Colony Brood-Cycle Forecasting Under Inspection-Lag Endogeneity
+      self: "This has real legs: the core insight is that standard time-series forecasting assumes regular, unbiased sampling, but beekeeping inspection is endogenous—sick colonies get inspected less, not more (fear of worsening stress). This breaks ARIMA's stationarity and lag-structure assumptions in a domain-specific way that forces a genuine methodological modification: either explicit endogeneity correction or inverse-probability weighting of sparse observations."
 
 ## Week of 2026-12-14
 
