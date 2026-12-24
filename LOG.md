@@ -14,6 +14,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
       self: "Has legs: applies betweenness centrality in a backward way—watchers are nodes, shared sightings are edges, and the signal is not 'find connector hubs' but 'detect when connector hubs collapse,' which requires inverting the technique to treat topological absence as evidence of unobserved expertise clustering."
 - [ ] `2026-12-23_colony-brood-forecast-lag-endogeneity` — Colony Brood-Cycle Forecasting Under Inspection-Lag Endogeneity
       self: "This has real legs: the core insight is that standard time-series forecasting assumes regular, unbiased sampling, but beekeeping inspection is endogenous—sick colonies get inspected less, not more (fear of worsening stress). This breaks ARIMA's stationarity and lag-structure assumptions in a domain-specific way that forces a genuine methodological modification: either explicit endogeneity correction or inverse-probability weighting of sparse observations."
+- [ ] `2026-12-24_garden-plot-companion-matching-harvest-endogeneity` — Garden Plot Companion Matching Under Harvest Timing Endogeneity
+      self: "This has real teeth: matching_recommendation assumes gardeners can be paired by compatibility (soil prefs, crop overlap, water access), but endogenous harvest-window synchronization makes the same compatible gardeners structurally unmatchable in certain seasons. The seam is that we must detect *infeasibility* as a signal of hidden constraints, not use matching as the primary signal."
 
 ## Week of 2026-12-14
 
