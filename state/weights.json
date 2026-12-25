@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-25",
   "domains": {
-    "competitive_birdwatching": 0.1338350986420569,
-    "community_theater_box_office": 0.13711082315901632,
-    "beekeeping_colony_health": 0.10571916148597002,
-    "disc_golf": 0.1196407100901036,
-    "thrift_store_pricing": 0.12420681531068502,
-    "amateur_radio_contest_logs": 0.13470123194497735,
-    "little_league_scheduling": 0.1377674957290625,
-    "community_garden_plots": 0.15228463179266305,
-    "local_trail_conditions": 0.14521400690425712,
-    "board_game_cafe_inventory": 0.15467247190210756,
-    "farmers_market_vendor_sales": 0.13071638985875902,
-    "youth_chess_tournament_pairings": 0.12490396025551552
+    "competitive_birdwatching": 0.11736410750563604,
+    "community_theater_box_office": 0.11996171199176628,
+    "beekeeping_colony_health": 0.11476943966755153,
+    "disc_golf": 0.10703746665494329,
+    "thrift_store_pricing": 0.1343006706571146,
+    "amateur_radio_contest_logs": 0.11862494676604088,
+    "little_league_scheduling": 0.14852781629947284,
+    "community_garden_plots": 0.16366650349807088,
+    "local_trail_conditions": 0.15630496968323004,
+    "board_game_cafe_inventory": 0.16614753544506797,
+    "farmers_market_vendor_sales": 0.14114056968056513,
+    "youth_chess_tournament_pairings": 0.1350341124149688
   },
   "techniques": {
-    "anomaly_detection": 0.07560303538025562,
-    "forecasting": 0.15570184335373324,
-    "matching_recommendation": 0.10259525143913614,
-    "clustering_segmentation": 0.07351296096754907,
-    "graph_network_analysis": 0.08971026264064594,
-    "optimization_scheduling": 0.08961868864325499,
-    "nlp_on_logs": 0.14247275174711685,
-    "causal_inference_observational": 0.09463501342749368
+    "anomaly_detection": 0.08261537855848178,
+    "forecasting": 0.1672162958373355,
+    "matching_recommendation": 0.09504969334636099,
+    "clustering_segmentation": 0.08036815637666525,
+    "graph_network_analysis": 0.08471520169605173,
+    "optimization_scheduling": 0.08447125012466444,
+    "nlp_on_logs": 0.1534448981886858,
+    "causal_inference_observational": 0.08825952285547299
   }
 }
