@@ -6,6 +6,11 @@
 Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed. Promote with `python runner/review.py promote <id>`.
 
 
+## Week of 2026-12-28
+
+- [ ] `2026-12-29_chess-pairing-feasibility-causal` — Youth Chess Pairing Feasibility Collapse Under Rating-Volatility Endogeneity
+      self: "This has real legs: standard causal inference assumes treatment assignment is independent, but chess pairing constraints make assignment endogenous to unobserved rating volatility. The technique must invert to detect *infeasibility* as evidence of confounding, not just measure effect sizes."
+
 ## Week of 2026-12-21
 
 - [ ] `2026-12-21_qso-interval-stationarity-band-switching` — QSO Interval Stationarity Collapse Under Band-Switching: Detecting Hidden Operator Mode Shifts via Scheduling Feasibility
