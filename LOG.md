@@ -10,6 +10,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
 
 - [ ] `2026-12-29_chess-pairing-feasibility-causal` — Youth Chess Pairing Feasibility Collapse Under Rating-Volatility Endogeneity
       self: "This has real legs: standard causal inference assumes treatment assignment is independent, but chess pairing constraints make assignment endogenous to unobserved rating volatility. The technique must invert to detect *infeasibility* as evidence of confounding, not just measure effect sizes."
+- [ ] `2026-12-29_garden-plot-adjacency-fragmentation` — Garden Plot Spatial-Temporal Network Fragmentation: When Adjacency-Based Collaboration Breaks Under Staggered Planting Schedules
+      self: "This has legs: the core insight is that adjacency-based graph analysis assumes simultaneous presence, but garden timing makes it temporal-conditional. The network fragmentation under scheduling constraints is real and forces you to build a time-windowed connectivity model that standard network analysis wasn't built for."
 
 ## Week of 2026-12-21
 
