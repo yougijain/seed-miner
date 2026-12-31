@@ -14,6 +14,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
       self: "This has legs: the core insight is that adjacency-based graph analysis assumes simultaneous presence, but garden timing makes it temporal-conditional. The network fragmentation under scheduling constraints is real and forces you to build a time-windowed connectivity model that standard network analysis wasn't built for."
 - [ ] `2026-12-30_colony-brood-nurse-network-collapse` — Bee Colony Trade-Off Network: Detecting Hidden Brood-Nurse Redistribution via Graph Density Collapse
       self: "This has legs: graph density is a global metric, but biological systems fragment *locally*—forcing the technique to invert from 'measure overall connectivity' to 'detect when fragmentation happens in specific neighborhoods of the network, signaling hidden colony-level constraints.'"
+- [ ] `2026-12-31_theater-revenue-anomaly-duration-endogeneity` — Theater Revenue Anomaly Detection via Show-Duration Endogeneity
+      self: "This has legs: standard anomaly detection (Isolation Forest) assumes stationarity in revenue distributions, but community theater revenue per seat depends endogenously on show duration (longer shows = fewer seats sold per slot, different revenue floor). The technique must invert from 'is revenue anomalous?' to 'is revenue anomalous *for this show duration*?', requiring duration-stratified anomaly detection or causal residualization—a genuine modification because the domain's economic structure breaks the stateless assumption."
 
 ## Week of 2026-12-21
 
