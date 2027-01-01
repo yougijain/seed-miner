@@ -16,6 +16,8 @@ Checking a box = promoted. `[x]` promoted · `[~]` rejected · `[ ]` unreviewed.
       self: "This has legs: graph density is a global metric, but biological systems fragment *locally*—forcing the technique to invert from 'measure overall connectivity' to 'detect when fragmentation happens in specific neighborhoods of the network, signaling hidden colony-level constraints.'"
 - [ ] `2026-12-31_theater-revenue-anomaly-duration-endogeneity` — Theater Revenue Anomaly Detection via Show-Duration Endogeneity
       self: "This has legs: standard anomaly detection (Isolation Forest) assumes stationarity in revenue distributions, but community theater revenue per seat depends endogenously on show duration (longer shows = fewer seats sold per slot, different revenue floor). The technique must invert from 'is revenue anomalous?' to 'is revenue anomalous *for this show duration*?', requiring duration-stratified anomaly detection or causal residualization—a genuine modification because the domain's economic structure breaks the stateless assumption."
+- [ ] `2027-01-01_qso-duration-forecast-band-regime` — QSO Duration Volatility Forecasting Under Band-Switching Regime Shifts
+      self: "Has legs: the core tension is real—forecasting assumes stationarity but amateur radio QSO patterns are driven by unobserved band propagation and operator mode (contest vs. ragchew), which induce regime switches that ARIMA can't name. The interesting bit is detecting WHERE forecasting fails as evidence of hidden regime structure, not just applying ARIMA to duration sequences."
 
 ## Week of 2026-12-21
 
